@@ -1,0 +1,110 @@
+export const demoQuestions = [
+  {
+    id: "q1",
+    type: "mcq",
+    category: "Quantitative Aptitude",
+    difficulty: "medium",
+    prompt: "A train running at 72 km/h crosses a pole in 10 seconds. What is its length?",
+    options: ["120 m", "180 m", "200 m", "240 m"],
+    correctAnswer: "200 m",
+    points: 2,
+  },
+  {
+    id: "q2",
+    type: "mcq",
+    category: "Logical Reasoning",
+    difficulty: "easy",
+    prompt: "Find the next term: 3, 6, 11, 18, 27, ?",
+    options: ["36", "38", "40", "42"],
+    correctAnswer: "38",
+    points: 2,
+  },
+  {
+    id: "q3",
+    type: "trueFalse",
+    category: "Verbal Ability",
+    difficulty: "easy",
+    prompt: "The word 'benevolent' means kind and generous.",
+    correctAnswer: "true",
+    points: 1,
+  },
+  {
+    id: "q4",
+    type: "shortAnswer",
+    category: "Quantitative Aptitude",
+    difficulty: "hard",
+    prompt: "If x + 1/x = 5, find x^2 + 1/x^2.",
+    acceptedAnswers: ["23"],
+    points: 3,
+  },
+  {
+    id: "q5",
+    type: "descriptive",
+    category: "Communication",
+    difficulty: "medium",
+    prompt: "Explain how you would prioritize tasks when handling multiple deadlines.",
+    points: 5,
+  },
+];
+
+export const demoTests = [
+  {
+    id: "t1",
+    title: "Campus Placement Aptitude Mock 01",
+    accessCode: "APT901",
+    durationMinutes: 35,
+    status: "active",
+    institution: "Riverside College",
+    eligibleGroups: ["BCA 2026", "BTech CSE 2026"],
+    startsAtLabel: "Today, 10:00 AM",
+    questions: demoQuestions,
+    attempts: 126,
+    averageScore: 72,
+  },
+  {
+    id: "t2",
+    title: "Logical Reasoning Screening Test",
+    accessCode: "LOG442",
+    durationMinutes: 20,
+    status: "scheduled",
+    institution: "North Valley School",
+    eligibleGroups: ["Class 12 Science"],
+    startsAtLabel: "Tomorrow, 9:30 AM",
+    questions: demoQuestions.slice(1, 4),
+    attempts: 58,
+    averageScore: 81,
+  },
+];
+
+export const demoUsers = [
+  {
+    email: "admin@aptora.com",
+    password: "admin123",
+    role: "admin",
+    name: "Admin User",
+    institution: "Aptora Admin",
+    group: "Management",
+  },
+  {
+    email: "student@riverside.edu",
+    password: "student123",
+    role: "student",
+    name: "Student User",
+    institution: "Riverside College",
+    group: "BCA 2026",
+  },
+  {
+    email: "student@northvalley.edu",
+    password: "student123",
+    role: "student",
+    name: "North Valley Student",
+    institution: "North Valley School",
+    group: "Class 12 Science",
+  },
+];
+
+export const demoAttempts = [
+  { id: "a1", name: "Aarav Sharma", test: "Campus Placement Aptitude Mock 01", score: 82, review: "Clear" },
+  { id: "a2", name: "Meera Iyer", test: "Campus Placement Aptitude Mock 01", score: 76, review: "1 descriptive pending" },
+  { id: "a3", name: "Kabir Khan", test: "Logical Reasoning Screening Test", score: 91, review: "Clear" },
+];
